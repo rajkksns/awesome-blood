@@ -1742,6 +1742,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [cleverNet HTTP benchmarks](https://github.com/cleverlang/clevernet) - Compare HTTP request handlers in Blood with implementations in other languages.
 - [Compiler source](https://github.com/anomalyco/blood/tree/dev/compiler) - Follow the self-hosted compiler from parsing through ownership checks to code generation.
 - [Crows](https://github.com/eridervishi/blood-benchmark-crows) - Compare Blood, Rust, and JavaScript by switching engines mid-flight in a [flocking simulation](https://eridervishi.github.io/blood-benchmark-crows/).
+- [ferroheme](https://github.com/rajkksns/ferroheme) - Compare Blood and Rust native libraries and WebAssembly modules across three deterministic workloads and a [live corrosion simulation](https://rajkksns.github.io/ferroheme/).
 - [Fragua language benchmarks](https://github.com/SifG22-Team/fragua) - Compare the Blood benchmark in this compiler project with implementations in other languages.
 - [hemocaller](https://github.com/Baremetal-Bioinformatics/hemocaller) - Compare VCF results from two implementations of the same benchmark.
 - [HttpArena](https://github.com/http-arena/HttpArena) - Benchmark Blood HTTP servers alongside implementations of the same workloads in other frameworks.
